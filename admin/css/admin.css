@@ -1,0 +1,23 @@
+.wpsync-wrap { max-width: 1180px; }
+.wpsync-card { background: #fff; border: 1px solid #dcdcde; border-radius: 4px; box-shadow: 0 1px 1px rgba(0,0,0,.04); margin: 18px 0; padding: 18px 22px; }
+.wpsync-card h2 { margin-top: 0; }
+.wpsync-card h2 span { align-items: center; background: #2271b1; border-radius: 50%; color: #fff; display: inline-flex; font-size: 13px; height: 23px; justify-content: center; margin-right: 7px; width: 23px; }
+.wpsync-inline { align-items: center; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.wpsync-items { max-height: 390px; overflow: auto; }
+.wpsync-items table { border-collapse: collapse; width: 100%; }
+.wpsync-items th, .wpsync-items td { border-bottom: 1px solid #dcdcde; padding: 8px; text-align: left; }
+.wpsync-items th { background: #f6f7f7; position: sticky; top: 0; }
+.wpsync-preview-item { border-left: 4px solid #2271b1; margin: 14px 0; padding: 9px 13px; background: #f6f7f7; }
+.wpsync-preview-item.is-conflict { border-left-color: #dba617; background: #fcf9e8; }
+.wpsync-preview-item.is-failed { border-left-color: #d63638; background: #fcf0f1; }
+.wpsync-preview-item ul { list-style: disc; margin-left: 20px; }
+.wpsync-status { border-radius: 11px; display: inline-block; font-size: 10px; font-weight: 700; line-height: 1; padding: 5px 7px; }
+.wpsync-status-success, .wpsync-status-unchanged { background: #d7f2d8; color: #176b21; }
+.wpsync-status-failed, .wpsync-status-conflict { background: #fbe0e1; color: #a02223; }
+.wpsync-status-running, .wpsync-status-source_changes, .wpsync-status-destination_changes { background: #fcf3cd; color: #735b00; }
+.wpsync-actions { align-items: center; display: flex; flex-wrap: wrap; gap: 8px; }
+.wpsync-actions form { display: inline; margin: 0; }
+.wpsync-site-id { font-size: 14px; user-select: all; }
+.wpsync-danger { border-left: 4px solid #d63638; }
+.wpsync-result { font-weight: 600; }
+@media (max-width: 782px) { .wpsync-inline { align-items: stretch; flex-direction: column; } .wpsync-inline input, .wpsync-inline button { width: 100%; } }
